@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menu - Ayyappan Dosa</title>
+
+    <!-- Remix Icon CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS File -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Header Start -->
+    <header class="header">
+        <nav class="nav">
+            <div class="container">
+                <div class="nav__wrapper">
+                    <div class="logo">
+                        <h1 class="A1">Ayyappan<span class="highlight">Dosa</span></h1>
+                    </div>
+
+                    <div class="navigation">
+                        <ul class="nav__menu">
+                            <li class="nav__item">
+                                <a href="index.html" class="nav__link">Home</a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="menu.html" class="nav__link" style="color: var(--primary-color);">Menu</a>
+                            </li>
+                            <li class="nav__item" id="nav-cart" style="display: none;">
+                                <a href="cart.html" class="nav__link">Cart</a>
+                            </li>
+                            <li class="nav__item">
+                                <a href="login.html" class="nav__link login-link"><i class="ri-user-line"></i> Login</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <span class="mobile__menu"><i class="ri-menu-line"></i></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <!-- Header End -->
+
+    <!-- Menu Section Start -->
+    <section class="menu-section-light">
+        <div class="menu-container">
+
+            <!-- Search & Header -->
+            <div class="menu-header">
+                <div class="back-nav">
+                    <i class="ri-arrow-left-line"></i> <span>Dosa</span>
+                </div>
+                <i class="ri-close-line close-icon"></i>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="filter-tabs">
+                <button class="filter-tab active">Restaurants</button>
+                <button class="filter-tab dark">Dishes</button>
+            </div>
+
+            <div class="filter-pills">
+                <div class="pill">Sort by <i class="ri-arrow-down-s-line"></i></div>
+                <div class="pill">Fast Delivery</div>
+                <div class="pill">Veg</div>
+                <div class="pill">Rated 4+</div>
+                <div class="pill">Rs 100-Rs 250</div>
+                <div class="pill">Rs 250+</div>
+                <div class="pill">Gourmet</div>
+            </div>
+
+            <!-- Food Items Grid -->
+            <div class="food-grid">
+
+                <!-- Card 1 -->
+                <div class="food-card">
+                    <div class="card-top">
+                        <div class="restaurant-info">
+                            <h4>By Vidyarthi Bhojnalaya</h4>
+                            <div class="meta-info"><i class="ri-star-fill"></i> 3.2 • 40-45 MINS</div>
+                        </div>
+                        <i class="ri-arrow-right-line arrow-icon"></i>
+                    </div>
+                    <div class="card-divider"></div>
+                    <div class="card-body">
+                        <div class="food-details">
+                            <div class="veg-icon">
+                                <div class="circle"></div>
+                            </div>
+                            <h3>Masala Dosa</h3>
+                            <div class="price">₹169</div>
+                            <div class="more-details">More Details ></div>
+                        </div>
+                        <div class="food-image-container">
+                            <img src="./images/A2.png" alt="Masala Dosa">
+                            <button class="add-btn" onclick="addToCart({name: 'Masala Dosa', price: 169})">ADD</button>
+                            <div class="customisable-text">Customisable</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="food-card">
+                    <div class="card-top">
+                        <div class="restaurant-info">
+                            <h4>By The Dosa By Choice</h4>
+                            <div class="meta-info"><i class="ri-star-fill"></i> 3.4 • 40-50 MINS</div>
+                        </div>
+                        <i class="ri-arrow-right-line arrow-icon"></i>
+                    </div>
+                    <div class="card-divider"></div>
+                    <div class="card-body">
+                        <div class="food-details">
+                            <div class="veg-icon">
+                                <div class="circle"></div>
+                            </div>
+                            <h3>Plain Dosa</h3>
+                            <div class="price"><span class="original-price">₹99</span> ₹94</div>
+                            <div class="more-details">More Details ></div>
+                        </div>
+                        <div class="food-image-container">
+                            <img src="./images/product-01.png" alt="Plain Dosa">
+                            <button class="add-btn" onclick="addToCart({name: 'Plain Dosa', price: 94})">ADD</button>
+                            <div class="customisable-text">Customisable</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="food-card">
+                    <div class="card-top">
+                        <div class="restaurant-info">
+                            <h4>By Mansarovar Restaurant</h4>
+                            <div class="meta-info"><i class="ri-star-fill"></i> 3.5 • 40-45 MINS</div>
+                        </div>
+                        <i class="ri-arrow-right-line arrow-icon"></i>
+                    </div>
+                    <div class="card-divider"></div>
+                    <div class="card-body">
+                        <div class="food-details">
+                            <div class="veg-icon">
+                                <div class="circle"></div>
+                            </div>
+                            <h3>Onion Dosa</h3>
+                            <div class="price">₹120</div>
+                            <div class="more-details">More Details ></div>
+                        </div>
+                        <div class="food-image-container">
+                            <img src="./images/product-02.png" alt="Onion Dosa">
+                            <button class="add-btn" onclick="addToCart({name: 'Onion Dosa', price: 120})">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="food-card">
+                    <div class="card-top">
+                        <div class="restaurant-info">
+                            <h4>By Royal Train Cuisine</h4>
+                            <div class="meta-info"><i class="ri-star-fill"></i> 4.1 • 35-40 MINS</div>
+                        </div>
+                        <i class="ri-arrow-right-line arrow-icon"></i>
+                    </div>
+                    <div class="card-divider"></div>
+                    <div class="card-body">
+                        <div class="food-details">
+                            <div class="veg-icon">
+                                <div class="circle"></div>
+                            </div>
+                            <h3>Rava Dosa</h3>
+                            <div class="price">₹140</div>
+                            <div class="more-details">More Details ></div>
+                        </div>
+                        <div class="food-image-container">
+                            <img src="./images/product-03.png" alt="Rava Dosa">
+                            <button class="add-btn" onclick="addToCart({name: 'Rava Dosa', price: 140})">ADD</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- Menu Section End -->
+
+
+    <script src="auth.js"></script>
+    <script src="cart.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>

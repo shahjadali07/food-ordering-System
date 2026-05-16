@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Ayyappan Dosa</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hidden {
+            display: none;
+        }
+
+        .auth-switch {
+            color: var(--primary-color);
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: 10px;
+            display: inline-block;
+        }
+
+        .back-btn {
+            background: none;
+            border: none;
+            color: #acb2b2;
+            cursor: pointer;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .otp-display {
+            background: rgba(161, 255, 105, 0.1);
+            padding: 10px;
+            border: 1px dashed var(--primary-color);
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 15px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body class="login-body">
+
+    <div class="login-container">
+
+        <!-- LOGIN FORM -->
+        <div id="loginSection">
+            <div class="login-header">
+                <h2>Welcome Back</h2>
+                <p>Please login to continue</p>
+            </div>
+
+            <div class="login-tabs">
+                <button class="login-tab active" id="tabUser" onclick="switchLogin('user')">User Login</button>
+                <button class="login-tab" id="tabAdmin" onclick="switchLogin('admin')">Admin Login</button>
+            </div>
+
+            <div class="login-form">
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" id="username" placeholder="Enter username">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="password" placeholder="Enter password">
+                </div>
+
+                <button class="login-btn" onclick="handleLogin()">Login</button>
+
+                <p style="text-align: center; margin-top: 15px; font-size: 0.9rem;">
+                    <span onclick="showForgotPassword()" class="auth-switch" style="font-size: 0.85rem;">Forgot
+                        Password?</span>
+                </p>
+
+                <p id="signupPrompt" style="text-align: center; margin-top: 20px;">
+                    Don't have an account? <span onclick="showSignup()" class="auth-switch">Sign Up</span>
+                </p>
+
+                <p class="login-footer">
+                    Back to <a href="index.html">Home</a>
+                </p>
+            </div>
+        </div>
+
+        <!-- SIGN UP FORM -->
+        <div id="signupSection" class="hidden">
+            <div class="login-header">
+                <button class="back-btn" onclick="showLogin()"><i class="ri-arrow-left-line"></i> Back</button>
+                <h2>Create Account</h2>
+                <p>Join us for delicious food!</p>
+            </div>
+
+            <div class="login-form">
+                <div class="input-group">
+                    <label>Username</label>
+                    <input type="text" id="regUsername" placeholder="Choose a username">
+                </div>
+                <div class="input-group">
+                    <label>Phone Number</label>
+                    <input type="tel" id="regPhone" placeholder="Enter phone number">
+                </div>
+                <div class="input-group">
+                    <label>Password</label>
+                    <input type="password" id="regPassword" placeholder="Create password">
+                </div>
+
+                <button class="login-btn" onclick="handleRegister()">Sign Up</button>
+            </div>
+        </div>
+
+        <!-- FORGOT PASSWORD SECTION -->
+        <div id="forgotSection" class="hidden">
+            <div class="login-header">
+                <button class="back-btn" onclick="showLogin()"><i class="ri-arrow-left-line"></i> Back</button>
+                <h2>Reset Password</h2>
+                <p>Relax, we got you.</p>
+            </div>
+
+            <!-- Step 1: Phone -->
+            <div id="forgotStep1">
+                <div class="input-group">
+                    <label>Enter Registered Phone Number</label>
+                    <input type="tel" id="resetPhone" placeholder="98765xxxxx">
+                </div>
+                <button class="login-btn" onclick="sendOtp()">Send OTP</button>
+            </div>
+
+            <!-- Step 2: OTP & New Password -->
+            <div id="forgotStep2" class="hidden">
+                <div id="simulatedOtp" class="otp-display"></div>
+                <div class="input-group">
+                    <label>Enter OTP</label>
+                    <input type="text" id="otpInput" placeholder="Enter 4 digit OTP">
+                </div>
+                <div class="input-group">
+                    <label>New Password</label>
+                    <input type="password" id="newPassword" placeholder="Enter new password">
+                </div>
+                <button class="login-btn" onclick="resetPassword()">Reset Password</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="admin.js"></script>
+</body>
+
+</html>
