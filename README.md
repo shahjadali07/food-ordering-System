@@ -107,20 +107,6 @@ cd online-food-ordering-system
 6. Track your order status
 
 ---
-
-# 📸 Screenshots
-
-Add screenshots of your project here.
-
-Example:
-
-* Home Page
-* Menu Page
-* Cart Page
-* Admin Dashboard
-
----
-
 # 🔒 Future Improvements
 
 * Online Payment Gateway Integration
