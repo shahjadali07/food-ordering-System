@@ -47,7 +47,11 @@
 
 <body class="login-body">
 
-    <div class="login-container">
+    <div class="login-container" style="position: relative;">
+        <!-- Theme Toggle -->
+        <span onclick="toggleTheme()" style="position: absolute; top: 15px; right: 20px; cursor: pointer; font-size: 1.5rem; color: var(--heading-color);">
+            <i class="ri-sun-line theme-toggle-icon"></i>
+        </span>
 
         <!-- LOGIN FORM -->
         <div id="loginSection">
@@ -148,6 +152,7 @@
 
     </div>
 
+    <script src="theme.js"></script>
     <script src="auth.js"></script>
     <script src="admin.js"></script>
 </body>

@@ -12,6 +12,15 @@
   --card-bg: #152833;
 }
 
+[data-theme="light"] {
+  --primary-color: #5ca133;
+  --secondary-color: #ffffff;
+  --heading-color: #1a1a1a;
+  --body-bg: #f8f9fa;
+  --small-text-color: #555555;
+  --card-bg: #ffffff;
+}
+
 /* base style */
 * {
   padding: 0;
@@ -102,7 +111,7 @@ section {
 }
 
 .nav__item:nth-child(1) a {
-  color: #fff;
+  color: var(--heading-color);
   position: relative;
   z-index: 9;
 }
